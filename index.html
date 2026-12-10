@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arrangementer – Erhvervsforeningen Testby</title>
+  <style>
+    :root {
+      --brand: #1f4e5f;
+      --brand-dark: #163a47;
+      --accent: #e0a526;
+      --text: #222;
+      --muted: #666;
+      --bg: #f6f5f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    .topbar {
+      background: var(--brand-dark);
+      color: #cfdde2;
+      font: 13px/1 system-ui, sans-serif;
+      padding: 8px 0;
+    }
+    .topbar .container { display: flex; justify-content: space-between; gap: 16px; }
+    header.site-header { background: var(--brand); color: #fff; }
+    header.site-header .container {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 20px; padding-bottom: 20px; gap: 24px; flex-wrap: wrap;
+    }
+    .logo { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; }
+    .logo-mark {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--accent); color: var(--brand-dark);
+      display: grid; place-items: center; font-weight: bold; font-size: 20px;
+    }
+    .logo-text { font-size: 20px; font-weight: bold; line-height: 1.2; }
+    .logo-text small { display: block; font-weight: normal; font-size: 13px; opacity: .8; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 24px; flex-wrap: wrap; }
+    nav a {
+      color: #fff; text-decoration: none; font: 15px system-ui, sans-serif;
+      padding-bottom: 4px; border-bottom: 2px solid transparent;
+    }
+    nav a:hover, nav a.active { border-bottom-color: var(--accent); }
+
+    /* Hero */
+    .page-hero { background: #fff; border-bottom: 1px solid #e4e1da; padding: 40px 0 32px; }
+    .breadcrumb { font: 13px system-ui, sans-serif; color: var(--muted); margin-bottom: 8px; }
+    .page-hero h1 { margin: 0 0 8px; font-size: 36px; color: var(--brand-dark); }
+    .page-hero p { margin: 0; max-width: 640px; color: var(--muted); }
+
+    /* Main / embed */
+    main { padding: 40px 0 64px; }
+    .embed-wrap { background: #fff; border: 1px solid #e4e1da; border-radius: 6px; padding: 24px; min-height: 200px; }
+
+    /* Footer */
+    footer.site-footer { background: #1b1b1b; color: #bbb; font: 14px/1.7 system-ui, sans-serif; }
+    footer .cols {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 32px; padding-top: 48px; padding-bottom: 32px;
+    }
+    footer h4 { color: #fff; margin: 0 0 12px; font-size: 15px; }
+    footer ul { list-style: none; margin: 0; padding: 0; }
+    footer a { color: #bbb; text-decoration: none; }
+    footer a:hover { color: var(--accent); }
+    footer .bottom { border-top: 1px solid #333; padding: 16px 0; font-size: 13px; color: #888; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>Netværk · Viden · Vækst for virksomheder i Testby</span>
+      <span>Tlf. 12 34 56 78 · kontakt@example.com</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="logo-mark">ET</span>
+        <span class="logo-text">Erhvervsforeningen Testby<small>Stærkere sammen siden 1987</small></span>
+      </a>
+      <nav aria-label="Hovedmenu">
+        <ul>
+          <li><a href="#">Forside</a></li>
+          <li><a href="#">Om foreningen</a></li>
+          <li><a href="#" class="active">Arrangementer</a></li>
+          <li><a href="#">Medlemmer</a></li>
+          <li><a href="#">Bliv medlem</a></li>
+          <li><a href="#">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Forside / Arrangementer</div>
+      <h1>Kommende arrangementer</h1>
+      <p>Mød andre virksomheder i området til morgenmøder, virksomhedsbesøg, faglige oplæg og netværksarrangementer.</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <div class="embed-wrap">
+        <!-- ClubCore embed START -->
+        <div data-clubcore-embed></div>
+        <script src="https://demo.clubcore.dk/embed.js" async></script>
+        <!-- ClubCore embed SLUT -->
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container cols">
+      <div>
+        <h4>Erhvervsforeningen Testby</h4>
+        Testvej 1<br>
+        1234 Testby<br>
+        CVR: 00000000
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        Tlf. 12 34 56 78<br>
+        <a href="#">kontakt@example.com</a><br>
+        Man–fre kl. 9–15
+      </div>
+      <div>
+        <h4>Genveje</h4>
+        <ul>
+          <li><a href="#">Arrangementer</a></li>
+          <li><a href="#">Bliv medlem</a></li>
+          <li><a href="#">Bestyrelsen</a></li>
+          <li><a href="#">Nyhedsbrev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Følg os</h4>
+        <ul>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container bottom">
+      © 2026 Erhvervsforeningen Testby · Dummy-side til test af embed · <a href="#">Privatlivspolitik</a>
+    </div>
+  </footer>
+
+</body>
+</html>
